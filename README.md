@@ -13,5 +13,6 @@ Every video comes with one template you can download and use right away.
 | 4 | The $ Sign in Excel Finally Explained (Absolute vs Relative) | 50-30-20_Split_Calculator.xlsx |
 | 5 | Stop Fighting Excel Formatting: Money, Percents & Dates | Monthly_Bill_Tracker.xlsx |
 | 6 | AutoFill & Flash Fill: Stop Typing the Same Thing Twice | 12_Month_Expense_Log.xlsx |
+| 7 | 15 Excel Shortcuts That Save You Hours | Excel_Shortcut_Cheat_Sheet.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
