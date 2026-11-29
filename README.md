@@ -1,0 +1,14 @@
+# It Just Clicks: free spreadsheet templates
+
+Free Excel templates from the **It Just Clicks** YouTube channel (@itjustclickslab).
+Every video comes with one template you can download and use right away.
+
+**Download:** open [Releases](../../releases/latest) and click the `.xlsx` file you want.
+
+| # | Video | Template |
+|---|---|---|
+| 1 | Excel for Absolute Beginners: Build Your First Budget in 5 Minutes | Simple_Monthly_Budget.xlsx |
+| 2 | Excel Formulas 101: Make Excel Do the Math for You | Paycheck_Calculator.xlsx |
+| 3 | Copy, Paste & Undo Like a Pro: Edit Your Budget Without Breaking It | Grocery_Budget.xlsx |
+
+Works in Excel (Windows and Mac) and Google Sheets (File > Import).
