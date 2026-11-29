@@ -10,5 +10,6 @@ Every video comes with one template you can download and use right away.
 | 1 | Excel for Absolute Beginners: Build Your First Budget in 5 Minutes | Simple_Monthly_Budget.xlsx |
 | 2 | Excel Formulas 101: Make Excel Do the Math for You | Paycheck_Calculator.xlsx |
 | 3 | Copy, Paste & Undo Like a Pro: Edit Your Budget Without Breaking It | Grocery_Budget.xlsx |
+| 4 | The $ Sign in Excel Finally Explained (Absolute vs Relative) | 50-30-20_Split_Calculator.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
