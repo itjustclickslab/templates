@@ -12,5 +12,6 @@ Every video comes with one template you can download and use right away.
 | 3 | Copy, Paste & Undo Like a Pro: Edit Your Budget Without Breaking It | Grocery_Budget.xlsx |
 | 4 | The $ Sign in Excel Finally Explained (Absolute vs Relative) | 50-30-20_Split_Calculator.xlsx |
 | 5 | Stop Fighting Excel Formatting: Money, Percents & Dates | Monthly_Bill_Tracker.xlsx |
+| 6 | AutoFill & Flash Fill: Stop Typing the Same Thing Twice | 12_Month_Expense_Log.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
