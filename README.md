@@ -16,5 +16,6 @@ Every video comes with one template you can download and use right away.
 | 7 | 15 Excel Shortcuts That Save You Hours | Excel_Shortcut_Cheat_Sheet.xlsx |
 | 8 | SUM, AVERAGE, MIN, MAX, COUNT & ROUND: Read Your Spending Like a Pro | Spending_Summary_Template.xlsx |
 | 9 | Sort & Filter Your Bank Transactions in Seconds | Transaction_Log_Template.xlsx |
+| 10 | One Tab per Month: Build Your 2027 Yearly Budget | 2027_Yearly_Budget_Template.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
