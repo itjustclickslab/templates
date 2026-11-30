@@ -15,5 +15,6 @@ Every video comes with one template you can download and use right away.
 | 6 | AutoFill & Flash Fill: Stop Typing the Same Thing Twice | 12_Month_Expense_Log.xlsx |
 | 7 | 15 Excel Shortcuts That Save You Hours | Excel_Shortcut_Cheat_Sheet.xlsx |
 | 9 | SUM, AVERAGE, MIN, MAX, COUNT & ROUND: Read Your Spending Like a Pro | Spending_Summary_Template.xlsx |
+| 10 | Sort & Filter Your Bank Transactions in Seconds | Transaction_Log_Template.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
