@@ -18,5 +18,6 @@ Every video comes with one template you can download and use right away.
 | 9 | Sort & Filter Your Bank Transactions in Seconds | Transaction_Log_Template.xlsx |
 | 10 | One Tab per Month: Build Your 2027 Yearly Budget | 2027_Yearly_Budget_Template.xlsx |
 | 11 | Open Your Bank's CSV in Excel (and Clean It in 2 Minutes) | Transaction_Cleanup_Sheet.xlsx + bank_export_november.csv |
+| 12 | Your First Excel Chart: Where Does Your Money Go? | Spending_Chart.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
