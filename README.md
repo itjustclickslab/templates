@@ -21,5 +21,6 @@ Every video comes with one template you can download and use right away.
 | 12 | Your First Excel Chart: Where Does Your Money Go? | Spending_Chart.xlsx |
 | 13 | Excel Tables (Ctrl+T): The Feature Nobody Told You About | Expense_Table.xlsx |
 | 21 | SUMIF: Total Every Spending Category Automatically | Category_Totals.xlsx |
+| 22 | COUNTIF: How Many Times Did I Really Eat Out? | Habit_Spending_Counter.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
