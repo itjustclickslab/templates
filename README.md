@@ -22,5 +22,6 @@ Every video comes with one template you can download and use right away.
 | 13 | Excel Tables (Ctrl+T): The Feature Nobody Told You About | Expense_Table.xlsx |
 | 21 | SUMIF: Total Every Spending Category Automatically | Category_Totals.xlsx |
 | 22 | COUNTIF: How Many Times Did I Really Eat Out? | Habit_Spending_Counter.xlsx |
+| 23 | SUMIFS & COUNTIFS: Totals by Month AND Category | Monthly_Category_Report.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
