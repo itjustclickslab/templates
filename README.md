@@ -27,5 +27,6 @@ Every video comes with one template you can download and use right away.
 | 25 | Clean Messy Bank Descriptions With Text Formulas | Merchant_Name_Cleaner.xlsx |
 | 26 | XLOOKUP: Auto-Categorize Your Bank Transactions | Auto_Categorizer.xlsx |
 | 27 | IFERROR & IFS: A Clean Budget With Zero Errors | Error_Proof_Budget.xlsx |
+| 28 | Every Excel Error Explained (and How to Find Broken Formulas) | Formula_Check_Sheet.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
