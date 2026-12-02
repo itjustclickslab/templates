@@ -20,5 +20,6 @@ Every video comes with one template you can download and use right away.
 | 11 | Open Your Bank's CSV in Excel (and Clean It in 2 Minutes) | Transaction_Cleanup_Sheet.xlsx + bank_export_november.csv |
 | 12 | Your First Excel Chart: Where Does Your Money Go? | Spending_Chart.xlsx |
 | 13 | Excel Tables (Ctrl+T): The Feature Nobody Told You About | Expense_Table.xlsx |
+| 21 | SUMIF: Total Every Spending Category Automatically | Category_Totals.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
