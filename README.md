@@ -23,5 +23,6 @@ Every video comes with one template you can download and use right away.
 | 21 | SUMIF: Total Every Spending Category Automatically | Category_Totals.xlsx |
 | 22 | COUNTIF: How Many Times Did I Really Eat Out? | Habit_Spending_Counter.xlsx |
 | 23 | SUMIFS & COUNTIFS: Totals by Month AND Category | Monthly_Category_Report.xlsx |
+| 24 | Excel Dates for Money: Paydays, Due Dates & Countdowns | Payday_Bill_Calendar.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
