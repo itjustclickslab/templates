@@ -32,5 +32,6 @@ Every video comes with one template you can download and use right away.
 | 30 | The 50/30/20 Rule in Excel: A Live Budget Dashboard | 50_30_20_Dashboard.xlsx |
 | 31 | Zero-Based Budget for Irregular Income in Excel | Zero_Based_Budget.xlsx |
 | 32 | Track Every Debt in One Sheet in Excel | Debt_Tracker.xlsx |
+| 33 | Savings Goals With Progress Bars in Excel | Sinking_Funds_Tracker.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
