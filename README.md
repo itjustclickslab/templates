@@ -33,5 +33,6 @@ Every video comes with one template you can download and use right away.
 | 31 | Zero-Based Budget for Irregular Income in Excel | Zero_Based_Budget.xlsx |
 | 32 | Track Every Debt in One Sheet in Excel | Debt_Tracker.xlsx |
 | 33 | Savings Goals With Progress Bars in Excel | Sinking_Funds_Tracker.xlsx |
+| 34 | Log Expenses From Your Phone in 5 Seconds (Google Forms + Excel) | Phone_Expense_Logger.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
