@@ -30,5 +30,6 @@ Every video comes with one template you can download and use right away.
 | 28 | Every Excel Error Explained (and How to Find Broken Formulas) | Formula_Check_Sheet.xlsx |
 | 29 | Lock Your Budget: Protect Formulas So Nobody Breaks Them | Protected_Budget.xlsx |
 | 30 | The 50/30/20 Rule in Excel: A Live Budget Dashboard | 50_30_20_Dashboard.xlsx |
+| 31 | Zero-Based Budget for Irregular Income in Excel | Zero_Based_Budget.xlsx |
 
 Works in Excel (Windows and Mac) and Google Sheets (File > Import).
