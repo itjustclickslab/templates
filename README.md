@@ -32,5 +32,6 @@ One file per lesson, with the same sheets as in the video, your tasks, and the a
 | 23 | Date and time formulas | [L23_Date_and_Time_Formulas.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L23_Date_and_Time_Formulas.xlsx) |
 | 24 | When formulas go wrong | [L24_When_Formulas_Go_Wrong.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L24_When_Formulas_Go_Wrong.xlsx) |
 | 25 | Project: a class gradebook | [L25_Class_Gradebook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L25_Class_Gradebook.xlsx) |
+| 26 | Excel Tables | [L26_Excel_Tables.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L26_Excel_Tables.xlsx) |
 
 If Excel opens the file in Protected View, click Enable Editing.
