@@ -33,5 +33,6 @@ One file per lesson, with the same sheets as in the video, your tasks, and the a
 | 24 | When formulas go wrong | [L24_When_Formulas_Go_Wrong.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L24_When_Formulas_Go_Wrong.xlsx) |
 | 25 | Project: a class gradebook | [L25_Class_Gradebook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L25_Class_Gradebook.xlsx) |
 | 26 | Excel Tables | [L26_Excel_Tables.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L26_Excel_Tables.xlsx) |
+| 27 | Sort and filter, advanced | [L27_Sort_and_Filter_Advanced.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L27_Sort_and_Filter_Advanced.xlsx) |
 
 If Excel opens the file in Protected View, click Enable Editing.
