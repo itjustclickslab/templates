@@ -37,5 +37,6 @@ One file per lesson, with the same sheets as in the video, your tasks, and the a
 | 28 | Counting and summing with conditions | [L28_Count_and_Sum_with_Conditions.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L28_Count_and_Sum_with_Conditions.xlsx) |
 | 29 | VLOOKUP | [L29_VLOOKUP.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L29_VLOOKUP.xlsx) |
 | 30 | INDEX and MATCH | [L30_INDEX_and_MATCH.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L30_INDEX_and_MATCH.xlsx) |
+| 31 | XLOOKUP | [L31_XLOOKUP.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L31_XLOOKUP.xlsx) |
 
 If Excel opens the file in Protected View, click Enable Editing.
