@@ -34,5 +34,6 @@ One file per lesson, with the same sheets as in the video, your tasks, and the a
 | 25 | Project: a class gradebook | [L25_Class_Gradebook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L25_Class_Gradebook.xlsx) |
 | 26 | Excel Tables | [L26_Excel_Tables.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L26_Excel_Tables.xlsx) |
 | 27 | Sort and filter, advanced | [L27_Sort_and_Filter_Advanced.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L27_Sort_and_Filter_Advanced.xlsx) |
+| 28 | Counting and summing with conditions | [L28_Count_and_Sum_with_Conditions.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L28_Count_and_Sum_with_Conditions.xlsx) |
 
 If Excel opens the file in Protected View, click Enable Editing.
