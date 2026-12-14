@@ -38,5 +38,6 @@ One file per lesson, with the same sheets as in the video, your tasks, and the a
 | 29 | VLOOKUP | [L29_VLOOKUP.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L29_VLOOKUP.xlsx) |
 | 30 | INDEX and MATCH | [L30_INDEX_and_MATCH.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L30_INDEX_and_MATCH.xlsx) |
 | 31 | XLOOKUP | [L31_XLOOKUP.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L31_XLOOKUP.xlsx) |
+| 32 | Data validation | [L32_Data_Validation.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L32_Data_Validation.xlsx) |
 
 If Excel opens the file in Protected View, click Enable Editing.
