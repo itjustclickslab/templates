@@ -31,13 +31,23 @@ One file per lesson, with the same sheets as in the video, your tasks, and the a
 | 22 | Text formulas | [L22_Text_Formulas.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L22_Text_Formulas.xlsx) |
 | 23 | Date and time formulas | [L23_Date_and_Time_Formulas.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L23_Date_and_Time_Formulas.xlsx) |
 | 24 | When formulas go wrong | [L24_When_Formulas_Go_Wrong.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L24_When_Formulas_Go_Wrong.xlsx) |
-| 25 | Project: a class gradebook | [L25_Class_Gradebook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L25_Class_Gradebook.xlsx) |
-| 26 | Excel Tables | [L26_Excel_Tables.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L26_Excel_Tables.xlsx) |
-| 27 | Sort and filter, advanced | [L27_Sort_and_Filter_Advanced.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L27_Sort_and_Filter_Advanced.xlsx) |
-| 28 | Counting and summing with conditions | [L28_Count_and_Sum_with_Conditions.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L28_Count_and_Sum_with_Conditions.xlsx) |
-| 29 | VLOOKUP | [L29_VLOOKUP.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L29_VLOOKUP.xlsx) |
-| 30 | INDEX and MATCH | [L30_INDEX_and_MATCH.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L30_INDEX_and_MATCH.xlsx) |
-| 31 | XLOOKUP | [L31_XLOOKUP.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L31_XLOOKUP.xlsx) |
-| 32 | Data validation | [L32_Data_Validation.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/L32_Data_Validation.xlsx) |
+| 25 | Project: a class gradebook | [Lesson_25_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_25_Practice_Workbook.xlsx) |
+| 26 | Excel Tables | [Lesson_26_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_26_Practice_Workbook.xlsx) |
+| 27 | Sort and filter, advanced | [Lesson_27_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_27_Practice_Workbook.xlsx) |
+| 28 | Counting and summing with conditions | [Lesson_28_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_28_Practice_Workbook.xlsx) |
+| 29 | VLOOKUP | [Lesson_29_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_29_Practice_Workbook.xlsx) |
+| 30 | INDEX and MATCH | [Lesson_30_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_30_Practice_Workbook.xlsx) |
+| 31 | XLOOKUP | [Lesson_31_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_31_Practice_Workbook.xlsx) |
+| 32 | Data validation | [Lesson_32_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_32_Practice_Workbook.xlsx) |
+| 33 | Conditional formatting | [Lesson_33_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_33_Practice_Workbook.xlsx) |
+| 34 | Charts | [Lesson_34_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_34_Practice_Workbook.xlsx) |
+| 35 | Combo charts and sparklines | [Lesson_35_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_35_Practice_Workbook.xlsx) |
+| 36 | PivotTables | [Lesson_36_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_36_Practice_Workbook.xlsx) |
+| 37 | Slicers and timelines | [Lesson_37_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_37_Practice_Workbook.xlsx) |
+| 38 | Named ranges | [Lesson_38_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_38_Practice_Workbook.xlsx) |
+| 39 | Protect and share | [Lesson_39_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_39_Practice_Workbook.xlsx) |
+| 40 | Data tools | [Lesson_40_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_40_Practice_Workbook.xlsx) |
+| 41 | Everyday statistics | [Lesson_41_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_41_Practice_Workbook.xlsx) |
+| 42 | Level 2 project: club tracker | [Lesson_42_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_42_Practice_Workbook.xlsx) |
 
 If Excel opens the file in Protected View, click Enable Editing.
