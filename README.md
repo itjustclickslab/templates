@@ -50,5 +50,6 @@ One file per lesson, with the same sheets as in the video, your tasks, and the a
 | 41 | Everyday statistics | [Lesson_41_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_41_Practice_Workbook.xlsx) |
 | 42 | Level 2 project: club tracker | [Lesson_42_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_42_Practice_Workbook.xlsx) |
 | 43 | Dynamic arrays: SORT, FILTER, UNIQUE, SEQUENCE | [Lesson_43_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_43_Practice_Workbook.xlsx) |
+| 44 | Dynamic arrays II: SORTBY, TAKE, VSTACK, TEXTSPLIT | [Lesson_44_Practice_Workbook.xlsx](https://github.com/itjustclickslab/templates/releases/download/v1/Lesson_44_Practice_Workbook.xlsx) |
 
 If Excel opens the file in Protected View, click Enable Editing.
